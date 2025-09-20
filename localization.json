@@ -1,0 +1,14 @@
+{
+    "pt": {
+        "happiness": "Felicidade",
+        "satiety": "Saciedade",
+        "energy": "Energia",
+        "age": "Idade"
+    },
+    "en": {
+        "happiness": "Happiness",
+        "satiety": "Satiety",
+        "energy": "Energy",
+        "age": "Age"
+    }
+}
